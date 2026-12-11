@@ -1,0 +1,8 @@
+.navbar {
+  background-color: #4a148c;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
